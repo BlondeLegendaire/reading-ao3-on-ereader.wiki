@@ -37,8 +37,8 @@ Only FanFicFare is truly mandatory. The three others are here to help you fine-t
 
 Calibre will need a restart. You can install all the plugins then restart once or restart after each installation. The choose is yours.
 
-## FanFicFare - Configuration
-### personal.ini
+# FanFicFare - Configuration
+## personal.ini
 
 Fair warning: this is gonna to be the least user-friendly part. 
 
@@ -64,7 +64,7 @@ remove_empty_p: true
 
 ![Pasted image 20250601180129](https://github.com/user-attachments/assets/75021577-32b5-43e4-8e57-52be3976ba11)
 
-#### Mirror sites
+### Mirror sites
 
 Since the beginning of the year 2025, servers of AO3 started having issues. JimmXinu, FanFicFare's maintainer, came with a simply workaround: mirror sites.
 
@@ -85,19 +85,19 @@ username:
 password:
 ```
 
-### FanFicFare - Calibre cover
+## FanFicFare - Calibre cover
 
 Some stories on Ao3 have their cover include in the first chapter. The following configuration will allow you to use by default the image find into it as a cover.
 
 ![image](https://github.com/user-attachments/assets/f584e445-bca8-4de6-a2e4-23136130a22a)
 
-### FanFicFare - Standard Columns
+## FanFicFare - Standard Columns
 
 ![image](https://github.com/user-attachments/assets/e9116085-6074-40bf-a9db-4fc8770e3326)
 
 Nothing special here. If your ereader is a Kobo, I would recommend to check "New only" for the Author(s) column. Kobo find epub by fic and author's name. If the name of the author change, the file will be uploaded again and you will loose your annotation, progression and reading stats.
 
-### FanFicFare - Custom Columns
+## FanFicFare - Custom Columns
 
 Calibre allows you to add custom columns and you can use them to stock various informations.
 
@@ -107,7 +107,7 @@ Here some examples of my custom columns:
 
 To add a custom column, check the chapter for the configuration of CountPages.
 
-## CountPages - Configuration
+# CountPages - Configuration
 
 If you don't care about numbers, feel free to skip this section.
 
