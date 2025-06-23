@@ -19,6 +19,7 @@ Like numerous open-source software, Calibre supports plugins. Here is the list o
 | CountPages     | Count pages and words in a fic and put the value in custom columns.<br>Can be plugged with the use of FanFicFare                                                                                                      |
 | Generate Cover | Very powerful: it allows you to generate easily a cover for the fic. I<br>Example : if FanFicFare find an image in the fic while downloading it, you can set the plugin to use it as a cover image.                   |
 | EpubMerge      | Merge together multiple fic in one anthology epub. Nice thing when you want to group one shots of a series.                                                                                                           |
+
 Only FanFicFare is truly mandatory. The three others are here to help you fine-tune your UX experience.
 
 # How to install a plugin?
