@@ -51,6 +51,7 @@ This is the parameters I use for Archive of your own and why:
 | -------------- | ---------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | is_adult       | Boolean    | true  | Allow to don't have to answer yes in the popup asking you if you're an adult.<br>Don't use it if you are not an adult.<br>                                               |
 | remove_empty_p | Boolean    | true  | Removes line breaks that some authors seem to abuse.<br>On one fic, this option cut more than 200 pages of line break.<br>Note: it will only suppress all the `<p></p>`. |
+
 How to edit the personal.ini file? 
 
 ![Pasted image 20250601175926](https://github.com/user-attachments/assets/34bbea8d-ebe7-4e63-b549-6d8e7cc7406f)
